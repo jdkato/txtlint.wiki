@@ -81,3 +81,15 @@ message: "Consider using '%s' instead of '%s'"
 # or
 message: "Consider using '%s'"
 ```
+
+**Full example**:
+
+```yaml
+type: substitution
+message: Consider using '%s' instead of '%s'
+ignorecase: true
+level: warning
+map:
+  abundance: plenty
+  accelerate: speed up
+```
