@@ -24,7 +24,7 @@ where *base*, *blog*, and *docs* are your styles. The [YAML](http://yaml.org/) f
 
 ## Check Types
 
-`checks` provide a high-level, boilerplate-free way to extend `txtlint`. They perform operations such as checking for consistency, counting occurrences and suggesting changes. 
+`checks` provide a high-level way to extend `txtlint`. They perform operations such as checking for consistency, counting occurrences and suggesting changes. 
 
 [`txtlint`](https://github.com/jdkato/txtlint/tree/master/rule) and its reference styles, [The Economist](https://github.com/jdkato/txtlint/tree/master/styles/TheEconomist) and [`write-good`](https://github.com/jdkato/txtlint/tree/master/styles/write-good), provide examples of how you can write your own rules.
 
