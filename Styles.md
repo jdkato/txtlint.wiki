@@ -30,6 +30,16 @@ where *base*, *blog*, and *docs* are your styles. The [YAML](http://yaml.org/) f
 
 ### existence
 
+```yaml
+type: existence
+message: "Consider removing '%s'"
+ignorecase: true
+level: warning
+tokens:
+  - appear to be
+  - arguably
+```
+
 The most common extension point is the `existence` check. As its name implies, it looks for the *existence* of particular strings.
 
 You may define these strings as elements of lists named either `tokens` or `raw`. The former converts its elements into a word-bounded group by default. For instance,
@@ -57,6 +67,16 @@ An `existence` expects its `message` to include a `%s` format specifier, which w
 
 ### substitution
 
+```yaml
+type: substitution
+message: Consider using '%s' instead of '%s'
+ignorecase: true
+level: warning
+map:
+  abundance: plenty
+  accelerate: speed up
+```
+
 A `substitution` check associates a string with a preferred form. If we want to suggest the use of "plenty" instead of "abundance," for example, we'd write:
 
 ```yaml
@@ -80,16 +100,4 @@ A `substitution` check can have one or two `%s` format specifiers in its `messag
 message: "Consider using '%s' instead of '%s'"
 # or
 message: "Consider using '%s'"
-```
-
-**Full example**:
-
-```yaml
-type: substitution
-message: Consider using '%s' instead of '%s'
-ignorecase: true
-level: warning
-map:
-  abundance: plenty
-  accelerate: speed up
 ```
