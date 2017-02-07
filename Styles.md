@@ -57,8 +57,8 @@ becomes `\b(?:foo|bar|baz)\b`. You can also use the keys `ignorecase` and `nonwo
 
 ```yaml
 raw:
-  - (?:foo)\sbar
-  - (baz)
+  - '(?:foo)\sbar'
+  - '(baz)'
 ```
 becomes `(?:foo)\sbar(baz)`.
 
@@ -88,8 +88,8 @@ The keys  may be regular expressions, but they cannot include nested capture gro
 
 ```yaml
 map:
-  (?:give|gave) rise to: lead to # this is okay
-  (give|gave) rise to: lead to # this is bad!
+  '(?:give|gave) rise to': lead to # this is okay
+  '(give|gave) rise to': lead to # this is bad!
 ```
 
 Like the `existence` check, `substitution` accepts the keys `ignorecase` and `nonword`.
@@ -111,7 +111,7 @@ scope: sentence
 level: suggestion
 max: 25
 tokens:
-  - \b(\w+)\b
+  - '\b(\w+)\b'
 ``` 
 
 An `occurrence` check limits the number of times a particular token can appear in a given scope. In the example above, we're limiting the number of words per sentence.
