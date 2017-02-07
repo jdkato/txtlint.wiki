@@ -17,6 +17,14 @@ Indented and raw HTML blocks are ignored. Fenced code blocks are ignored if no i
 
 As an example of our Markdown support, we've annotated Markdown Here's [Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) according to how `txtlint` would lint it: [Markdown-Here-Annotated.txt](https://gist.github.com/jdkato/ce10dcb18e0cf6f65d11cfddc26f010e).
 
+## HTML
+
+## reStructuredText
+
+## AsciiDoc
+
+## LaTeX
+
 ## Source Code
 
 |   Syntax   |          Extensions         |                                                        Tokens (scope)                                                       |
