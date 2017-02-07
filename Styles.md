@@ -101,3 +101,19 @@ message: "Consider using '%s' instead of '%s'"
 # or
 message: "Consider using '%s'"
 ```
+
+### occurrence
+
+```yaml
+message: "Sentences should be less than 25 words"
+type: occurrence
+scope: sentence
+level: suggestion
+max: 25
+tokens:
+  - \b(\w+)\b
+``` 
+
+An `occurrence` check limits the number of times a particular token can appear in a given scope. In the example above, we're limiting the number of words per sentence.
+
+This is the only check that doesn't accept a format specifier in its message.
