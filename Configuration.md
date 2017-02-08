@@ -5,7 +5,7 @@ The basic structure of a config file is as follows:
 ```ini
 # Core settings
 StylesPath = path/to/my/project/styles/directory
-MinAlertLevel = warning
+MinAlertLevel = warning # suggestion, warning or error
 
 # Global settings (applied to every syntax)
 [*]
