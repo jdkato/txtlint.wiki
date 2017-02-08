@@ -1,3 +1,7 @@
-Welcome to the txtlint wiki!
+Welcome to the txtlint wiki! Let's get started 💥!
 
-Choose a topic on the right to get started 💥!
+## Windows
+
+## macOS
+
+## Linux
