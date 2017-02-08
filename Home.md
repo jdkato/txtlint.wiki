@@ -1,7 +1,7 @@
 Welcome to the txtlint wiki! Let's get started 💥!
 
-## Windows
+### Windows
 
-## macOS
+### macOS
 
-## Linux
+### Linux
