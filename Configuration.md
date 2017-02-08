@@ -9,7 +9,9 @@ MinAlertLevel = warning # suggestion, warning or error
 
 # Global settings (applied to every syntax)
 [*]
-BasedOnStyles = TheEconomist
+# List of styles to load
+BasedOnStyles = txtlint, MyCustomStyle
+# Style.Rule = {YES, NO} to enable or disable a specific rule
 txtlint.Editorializing = YES
 ...
 
