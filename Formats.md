@@ -1,13 +1,23 @@
-`txtlint` supports Markdown, Asciidoc, reStructuredText, HTML, LaTeX, and source code. 
+`txtlint` supports Markdown, AsciiDoc, reStructuredText, HTML, LaTeX, and source code. 
 
-The current approach to supporting these formats is simple (and likely suboptimal&mdash;I expect the strategy to change prior to v1.0.0): 
+The current approach to supporting these formats is simple: 
 
 1. We read through the file line-by-line;
 2. as we're reading, we look for certain sections (headings, codeblocks, etc.) and apply scopes to them; and
 3. depending on the scope, we either ignore it or lint it.
 
-
 ## Scoping
+
+`txtlint` uses a scoping system to provide greater control over where rules apply. A scope is specified through a *selector* such as `text.paragraph.rst`, which indicates that the rule applies to all paragraphs in reStrucutredText files.
+
+`text` forms then base of all selectors; that is, a rule with a scope of `text` will apply in all contexts. Each subsequent level makes the selector more specific. Here are a few examples:
+
+- `text.comment` (or just `comment`) matches all comments;
+- `text.comment.line` matches all line comments;
+- `text.heading.md` matches all Markdown headings; and
+- `text.html` matches all HTML scopes.
+
+See the sections below to learn more about each format's possible scopes.
 
 ## Markdown
 
