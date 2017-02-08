@@ -29,6 +29,8 @@ We support HTML through Go's [HTML5-compliant tokenizer and parser](https://godo
 
 ## LaTeX
 
+LaTeX is only scoped as `text.tex`.
+
 ## Source Code
 
 |   Syntax   |          Extensions         |                                                        Tokens (scope)                                                       |
