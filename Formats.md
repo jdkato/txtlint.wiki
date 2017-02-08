@@ -10,7 +10,7 @@ The current approach to supporting these formats is simple:
 
 `txtlint` uses a scoping system to provide greater control over where rules apply. A scope is specified through a *selector* such as `text.paragraph.rst`, which indicates that the rule applies to all paragraphs in reStrucutredText files.
 
-`text` forms then base of all selectors; that is, a rule with a scope of `text` will apply in all contexts. Each subsequent level makes the selector more specific. Here are a few examples:
+`text` forms the base of all selectors&mdash;a rule with a scope of `text` will apply in all contexts. Each subsequent level makes the selector more specific. Here are a few examples:
 
 - `text.comment` (or just `comment`) matches all comments;
 - `text.comment.line` matches all line comments;
