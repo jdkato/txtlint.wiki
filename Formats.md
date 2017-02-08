@@ -1,6 +1,6 @@
 `txtlint` supports Markdown, Asciidoc, reStructuredText, HTML, LaTeX, and source code. 
 
-The current approach to supporting these formats (except for HTML) is simple (and likely suboptimal&mdash;I expect the strategy to change prior to v1.0.0): 
+The current approach to supporting these formats is simple (and likely suboptimal&mdash;I expect the strategy to change prior to v1.0.0): 
 
 1. We read through the file line-by-line;
 2. as we're reading, we look for certain sections (headings, codeblocks, etc.) and apply scopes to them; and
