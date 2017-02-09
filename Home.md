@@ -6,6 +6,10 @@ Welcome to the txtlint wiki! Let's get started 💥!
 
 ### Using `go get`
 
+```bash
+$ go get github.com/jdkato/txtlint
+```
+
 ### Binary Install
 
 The first step is to choose an installation directory. This can be anywhere on your system, but our recommendations are:
