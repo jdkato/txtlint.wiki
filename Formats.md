@@ -25,7 +25,7 @@ See the sections below to learn more about each format's possible scopes.
 
 `txtlint` applies four scopes to Markdown: `text.md`, `paragraph.md`, `sentence.md`, and `heading.md`.
 
-Indented and raw HTML blocks are ignored. Fenced code blocks are ignored if no info string is provided. If an info string is provided, we try to lint it according to its syntax (see Source Code). Inline code such as `` `foo` `` are also ignored.
+Indented and raw HTML blocks are ignored. Fenced code blocks are ignored if no info string is provided. If an info string is provided, we try to lint it according to its syntax (see Source Code). Inline code such as `` \`foo\` `` is also ignored.
 
 ## HTML
 
@@ -46,7 +46,7 @@ Code blocks are linted according to their syntax. For example,
       "just a test"
       print 8/2
 ```
-would be linted as Python source code. If a syntax isn't recognized or isn't provided, the block is ignored.
+would be linted as Python source code. If a syntax isn't recognized or isn't provided, the block is ignored. Inline literals such as ```` ``foo`` ```` are also ignored.
 
 ## AsciiDoc
 
