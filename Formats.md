@@ -43,8 +43,8 @@ Code blocks are linted according to their syntax. For example,
 .. code:: python
 
   def my_function():
-      "just a test"
-      print 8/2
+      """just a test"""
+      print("bye")
 ```
 would be linted as Python source code. If a syntax isn't recognized or isn't provided, the block is ignored. Inline literals such as ```` ``foo`` ```` are also ignored.
 
