@@ -25,7 +25,14 @@ See the sections below to learn more about each format's possible scopes.
 
 `txtlint` applies four scopes to Markdown: `text.md`, `paragraph.md`, `sentence.md`, and `heading.md`.
 
-Indented and raw HTML blocks are ignored. Fenced code blocks are ignored if no info string is provided. If an info string is provided, we try to lint it according to its syntax (see Source Code). Inline code such as `` \`foo\` `` is also ignored.
+Indented and raw HTML blocks are ignored. Fenced code blocks are ignored if no info string is provided. If an info string is provided, we try to lint it according to its syntax (see Source Code). For example,
+
+
+    ```js
+    console.log("hi") // This is a comment
+    ```
+
+would be linted as JavaScript. Inline code such as `` \`foo\` `` is also ignored.
 
 ## HTML
 
