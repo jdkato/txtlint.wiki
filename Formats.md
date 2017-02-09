@@ -8,20 +8,20 @@ The current approach to supporting these formats is simple:
 
 ## Scoping
 
-`txtlint` uses a scoping system to provide greater control over where rules apply. A scope is specified through a *selector* such as `text.paragraph.rst`, which indicates that the rule applies to all paragraphs in reStrucutredText files.
+`txtlint` uses a scoping system to provide greater control over where rules apply. A scope is specified through a *selector* such as `paragraph.rst`, which indicates that the rule applies to all paragraphs in reStrucutredText files.
 
 `text` forms the base of all selectors&mdash;a rule with a scope of `text` will apply in all contexts. Each subsequent level makes the selector more specific. Here are a few examples:
 
-- `text.comment` (or just `comment`) matches all comments;
-- `text.comment.line` matches all line comments;
-- `text.heading.md` matches all Markdown headings; and
+- `comment` matches all comments;
+- `comment.line` matches all line comments;
+- `heading.md` matches all Markdown headings; and
 - `text.html` matches all HTML scopes.
 
 See the sections below to learn more about each format's possible scopes.
 
 ## Markdown
 
-`txtlint` applies three scopes to Markdown: `text.paragraph.md`, `text.sentence.md`, and `text.heading.md`.
+`txtlint` applies four scopes to Markdown: `text.md`, `paragraph.md`, `sentence.md`, and `heading.md`.
 
 Indented and raw HTML blocks are ignored. Fenced code blocks are ignored if no info string is provided. If an info string is provided, we try to lint it according to its syntax (see Source Code).
 
@@ -29,7 +29,7 @@ As an example of our Markdown support, we've annotated Markdown Here's [Cheatshe
 
 ## HTML
 
-We support HTML through Go's [HTML5-compliant tokenizer and parser](https://godoc.org/golang.org/x/net/html). HTML gets the same scopes as Markdown: `text.paragraph.html`, `text.sentence.html`, and `text.heading.html`.
+We support HTML through Go's [HTML5-compliant tokenizer and parser](https://godoc.org/golang.org/x/net/html). HTML gets the same scopes as Markdown: `text.html`, `paragraph.html`, `sentence.html`, and `heading.html`.
 
 `script` and `style` tags are ignored.
 
