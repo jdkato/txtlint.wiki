@@ -117,3 +117,19 @@ tokens:
 An `occurrence` check limits the number of times a particular token can appear in a given scope. In the example above, we're limiting the number of words per sentence.
 
 This is the only check that doesn't accept a format specifier in its message.
+
+### repetition
+
+```yaml
+type: repetition
+message: "'%s' is repeated!"
+level: error
+scope: paragraph
+ignorecase: true
+tokens:
+  - '[^\s]+'
+```
+
+A `repetition`  check  looks for repeated occurrences of its tokens. If `ignorecase` is set to `true`, it will convert all tokens to lower case for comparison purposes.
+
+ 
