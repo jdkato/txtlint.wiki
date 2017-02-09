@@ -127,7 +127,7 @@ level: error
 scope: paragraph
 ignorecase: true
 tokens:
-  - '[^\s]+'
+  - '\b(\w+)\b'
 ```
 
 A `repetition`  check  looks for repeated occurrences of its tokens. If `ignorecase` is set to `true`, it will convert all tokens to lower case for comparison purposes.
