@@ -1,12 +1,12 @@
 Welcome to the txtlint wiki! Let's get started 💥!
 
-## With an Installer
+### With an Installer
 
-## Using a Package Manager
+### Using a Package Manager
 
-## Using `go get`
+### Using `go get`
 
-## Binary Install
+### Binary Install
 
 The first step is to choose an installation directory. This can be anywhere on your system, but our recommendations are:
 
