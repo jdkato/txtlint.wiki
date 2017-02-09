@@ -6,6 +6,8 @@ The current approach to supporting these formats is simple:
 2. as we're reading, we look for certain sections (headings, codeblocks, etc.) and apply scopes to them; and
 3. depending on the scope, we either ignore it or lint it.
 
+You can run `txtlint --debug file` to have `file` annotated line-by-line according to how it was linted. For example, here's an annotated version of Markdown Here's Cheatsheet: [Markdown-Here-Annotated.txt](https://gist.github.com/jdkato/ce10dcb18e0cf6f65d11cfddc26f010e).
+
 ## Scoping
 
 `txtlint` uses a scoping system to provide greater control over where rules apply. A scope is specified through a *selector* such as `paragraph.rst`, which indicates that the rule applies to all paragraphs in reStrucutredText files.
@@ -23,9 +25,7 @@ See the sections below to learn more about each format's possible scopes.
 
 `txtlint` applies four scopes to Markdown: `text.md`, `paragraph.md`, `sentence.md`, and `heading.md`.
 
-Indented and raw HTML blocks are ignored. Fenced code blocks are ignored if no info string is provided. If an info string is provided, we try to lint it according to its syntax (see Source Code).
-
-As an example of our Markdown support, we've annotated Markdown Here's [Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) according to how `txtlint` would lint it: [Markdown-Here-Annotated.txt](https://gist.github.com/jdkato/ce10dcb18e0cf6f65d11cfddc26f010e).
+Indented and raw HTML blocks are ignored. Fenced code blocks are ignored if no info string is provided. If an info string is provided, we try to lint it according to its syntax (see Source Code). Inline code such as `` `foo` `` are also ignored.
 
 ## HTML
 
@@ -34,6 +34,19 @@ We support HTML through Go's [HTML5-compliant tokenizer and parser](https://godo
 `script` and `style` tags are ignored.
 
 ## reStructuredText
+
+`txtlint` applies four scopes to reStructuredText: `text.rst`, `paragraph.rst`, `sentence.rst`, and `heading.rst`.
+
+Code blocks are linted according to their syntax. For example, 
+
+```rst
+.. code:: python
+
+  def my_function():
+      "just a test"
+      print 8/2
+```
+would be linted as Python source code. If a syntax isn't recognized or isn't provided, the block is ignored.
 
 ## AsciiDoc
 
