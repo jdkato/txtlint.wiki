@@ -32,7 +32,7 @@ Indented and raw HTML blocks are ignored. Fenced code blocks are ignored if no i
     console.log("hi") // This is a comment
     ```
 
-would be linted as JavaScript. Inline code such as `` \`foo\` `` is also ignored.
+would be linted as JavaScript. Inline code such as `` `foo` `` is also ignored.
 
 ## HTML
 
