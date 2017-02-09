@@ -29,7 +29,7 @@ Indented and raw HTML blocks are ignored. Fenced code blocks are ignored if no i
 
 ## HTML
 
-We support HTML through Go's [HTML5-compliant tokenizer and parser](https://godoc.org/golang.org/x/net/html). HTML gets the same scopes as Markdown: `text.html`, `paragraph.html`, `sentence.html`, and `heading.html`.
+HTML gets four scopes: `text.html`, `paragraph.html`, `sentence.html`, and `heading.html`.
 
 `script` and `style` tags are ignored.
 
