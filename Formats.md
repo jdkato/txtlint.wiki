@@ -6,7 +6,7 @@ The current approach to supporting these formats is simple:
 2. as we're reading, we look for certain sections (headings, codeblocks, etc.) and apply scopes to them; and
 3. depending on the scope, we either ignore it or lint it.
 
-You can run `txtlint --debug file` to have `file` annotated line-by-line according to how it was linted. For example, here's an annotated version of Markdown Here's Cheatsheet: [Markdown-Here-Annotated.txt](https://gist.github.com/jdkato/ce10dcb18e0cf6f65d11cfddc26f010e).
+You can run `txtlint --debug file` to have `file` annotated line-by-line according to how it was linted. For example, here's an annotated version of Markdown Here's Cheatsheet: [Markdown-Here-Annotated.txt](https://gist.github.com/jdkato/ce10dcb18e0cf6f65d11cfddc26f010e). If you come across a bug, feel free to create [an Issue](https://github.com/jdkato/txtlint/issues/new) 
 
 ## Scoping
 
