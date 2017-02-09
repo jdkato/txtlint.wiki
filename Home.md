@@ -1,7 +1,24 @@
 Welcome to the txtlint wiki! Let's get started 💥!
 
-### Windows
+## With an Installer
 
-### macOS
+## Using a Package Manager
 
-### Linux
+## Using `go get`
+
+## Binary Install
+
+The first step is to choose an installation directory. This can be anywhere on your system, but our recommendations are:
+
+- **Windows**: `C:\txtlint`
+- **macOS** and **Linux**: `~/txtlint`
+
+Now, you'll want to create two subdirectories: `bin` and `styles`. So, our directory structure should look like this:
+
+```
+txtlint/
+├── bin/ 
+└── styles/
+``` 
+
+Next, we need to download a binary from the [releases page](https://github.com/jdkato/txtlint/releases).
