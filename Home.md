@@ -1,4 +1,4 @@
-Welcome to the vale wiki! Let's get started 💥!
+Welcome to the Vale wiki! Let's get started 💥!
 
 The first step is to choose an installation directory. This can be anywhere on your system, but our recommendations are:
 
@@ -13,4 +13,6 @@ vale/
 └── styles/
 ``` 
 
-Next, we need to download a binary from the [releases page](https://github.com/jdkato/txtlint/releases).
+Next, we need to download a binary from the [releases page](https://github.com/jdkato/vale/releases).
+
+(**NOTE**: There are plans to make this process even easier for v1.0.0; you can track our [progress here](https://github.com/jdkato/vale/projects/3)).
