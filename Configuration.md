@@ -1,4 +1,4 @@
-`txtlint` looks for its configuration in a file named `.txtlint` or `_txtlint`. This file may be located in the current working directory or `$HOME`. If config files are present in both locations, the working directory's takes precedence.
+vale looks for its configuration in a file named `.vale` or `_vale`. This file may be located in the current working directory or `$HOME`. If config files are present in both locations, the working directory's takes precedence.
 
 The basic structure of a config file is as follows:
 
@@ -12,7 +12,7 @@ MinAlertLevel = warning # suggestion, warning or error
 # List of styles to load
 BasedOnStyles = txtlint, MyCustomStyle
 # Style.Rule = {YES, NO} to enable or disable a specific rule
-txtlint.Editorializing = YES
+vale.Editorializing = YES
 ...
 
 # Syntax-specific settings
@@ -26,7 +26,7 @@ txtlint.Editorializing = YES
 Let's say we're working on a project with Python source code and reStructuredText documentation. Assuming we have styles named `base` (with general style rules) and `ProjectName` (with project-specific rules), we could have a config file like this:
 
 ```ini 
-StylesPath = txtlint-styles
+StylesPath = styles
 
 [*.{rst,py}]
 BasedOnStyles = base, ProjectName
