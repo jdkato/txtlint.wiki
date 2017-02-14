@@ -169,3 +169,5 @@ Running `vale` on the above text with our example rule yields the following:
 ```
 test.md:1:224:vale.UnexpandedAcronyms:'DAFB' has no definition
 ```
+
+A `conditional` check also takes an optional `exceptions` list. Any token listed as an exception will not be flagged.
