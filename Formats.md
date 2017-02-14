@@ -59,6 +59,19 @@ would be linted as Python source code. If a syntax isn't recognized or isn't pro
 
 Vale applies four scopes to Asciidoc: `text.adoc`, `paragraph.adoc`, `sentence.adoc`, and `heading.adoc`.
 
+Like Markdown and reStructuredText, Asciidoc code blocks will be linted if a syntax is provided:
+
+```adoc
+[source, python]
+----
+def foo():
+    """
+    This will be linted as Python.
+    """
+    obviously = False
+----
+```
+
 ## LaTeX
 
 LaTeX is only scoped as `text.tex`.
