@@ -1,4 +1,4 @@
-`txtlint` supports Markdown, AsciiDoc, reStructuredText, HTML, LaTeX, and source code. 
+Vale supports Markdown, AsciiDoc, reStructuredText, HTML, LaTeX, and source code. 
 
 The current approach to supporting these formats is simple: 
 
@@ -6,11 +6,11 @@ The current approach to supporting these formats is simple:
 2. as we're reading, we look for certain sections (headings, codeblocks, etc.) and apply scopes to them; and
 3. depending on the scope, we either ignore it or lint it.
 
-You can run `txtlint --debug file` to have `file` annotated line-by-line according to how it was linted. For example, here's an annotated version of Markdown Here's Cheatsheet: [Markdown-Here-Annotated.txt](https://gist.github.com/jdkato/ce10dcb18e0cf6f65d11cfddc26f010e). If you come across a bug, feel free to create [an Issue](https://github.com/jdkato/txtlint/issues/new).
+You can run `vale --debug file` to have `file` annotated line-by-line according to how it was linted. For example, here's an annotated version of Markdown Here's Cheatsheet: [Markdown-Here-Annotated.txt](https://gist.github.com/jdkato/ce10dcb18e0cf6f65d11cfddc26f010e). If you come across a bug, feel free to create [an Issue](https://github.com/jdkato/txtlint/issues/new).
 
 ## Scoping
 
-`txtlint` uses a scoping system to provide greater control over where rules apply. A scope is specified through a *selector* such as `paragraph.rst`, which indicates that the rule applies to all paragraphs in reStrucutredText files.
+Vale uses a scoping system to provide greater control over where rules apply. A scope is specified through a *selector* such as `paragraph.rst`, which indicates that the rule applies to all paragraphs in reStrucutredText files.
 
 `text` forms the base of all selectors&mdash;a rule with a scope of `text` will apply in all contexts. Each subsequent level makes the selector more specific. Here are a few examples:
 
@@ -23,7 +23,7 @@ See the sections below to learn more about each format's possible scopes.
 
 ## Markdown
 
-`txtlint` applies four scopes to Markdown: `text.md`, `paragraph.md`, `sentence.md`, and `heading.md`.
+Vale applies four scopes to Markdown: `text.md`, `paragraph.md`, `sentence.md`, and `heading.md`.
 
 Indented and raw HTML blocks are ignored. Fenced code blocks are ignored if no info string is provided. If an info string is provided, we try to lint it according to its syntax (see Source Code). For example,
 
@@ -42,7 +42,7 @@ HTML gets four scopes: `text.html`, `paragraph.html`, `sentence.html`, and `head
 
 ## reStructuredText
 
-`txtlint` applies four scopes to reStructuredText: `text.rst`, `paragraph.rst`, `sentence.rst`, and `heading.rst`.
+Vale applies four scopes to reStructuredText: `text.rst`, `paragraph.rst`, `sentence.rst`, and `heading.rst`.
 
 Code blocks are linted according to their syntax. For example, 
 
@@ -57,7 +57,7 @@ would be linted as Python source code. If a syntax isn't recognized or isn't pro
 
 ## AsciiDoc
 
-`txtlint` applies four scopes to Asciidoc: `text.adoc`, `paragraph.adoc`, `sentence.adoc`, and `heading.adoc`.
+Vale applies four scopes to Asciidoc: `text.adoc`, `paragraph.adoc`, `sentence.adoc`, and `heading.adoc`.
 
 ## LaTeX
 
