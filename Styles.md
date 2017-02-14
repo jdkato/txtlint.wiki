@@ -26,7 +26,7 @@ where *base*, *blog*, and *docs* are your styles. The [YAML](http://yaml.org/) f
 
 `checks` provide a high-level way to extend Vale. They perform operations such as checking for consistency, counting occurrences and suggesting changes. 
 
-[Vale](https://github.com/jdkato/txtlint/tree/master/rule) and its reference styles, [The Economist](https://github.com/jdkato/txtlint/tree/master/styles/TheEconomist) and [`write-good`](https://github.com/jdkato/txtlint/tree/master/styles/write-good), provide examples of how you can write your own rules.
+[Vale](https://github.com/jdkato/vale/tree/master/rule) and its reference styles, [The Economist](https://github.com/jdkato/vale/tree/master/styles/TheEconomist) and [`write-good`](https://github.com/jdkato/vale/tree/master/styles/write-good), provide examples of how you can write your own rules.
 
 ### existence
 
@@ -132,4 +132,40 @@ tokens:
 
 A `repetition`  check  looks for repeated occurrences of its tokens. If `ignorecase` is set to `true`, it will convert all tokens to lower case for comparison purposes.
 
- 
+### consistency
+
+```yaml
+type: consistency
+message: "Inconsistent spelling of '%s'"
+level: warning
+scope: text
+ignorecase: true
+map:
+  advisor: adviser
+  centre: center
+```
+
+A `consistency` check will ensure that a key and its value (e.g., "advisor" and "adviser") don't both occur in its scope.
+
+### conditional
+
+```yaml
+type: conditional
+message: "'%s' has no definition"
+level: warning
+scope: text
+if: \b([A-Z]{3,5})\b
+then: (?:\b[A-Z][a-z]+ )+\(([A-Z]{3,5})\)
+exceptions:
+  - ABC
+```
+
+A `conditional` check ensures that the existence of `if` implies the existence of `then`. For example, consider the following text:
+
+> According to Wikipedia, the World Health Organization (WHO) is a specialized agency of the United Nations that is concerned with international public health. We can now use WHO because it has been defined, but we can't use DAFB because people may not know what it represents. We can use `DAFB` when it's presented as code, though.
+
+Running `vale` on the above text with our example rule yields the following:
+
+```
+test.md:1:224:vale.UnexpandedAcronyms:'DAFB' has no definition
+```
