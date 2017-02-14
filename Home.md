@@ -13,6 +13,6 @@ vale/
 └── styles/
 ``` 
 
-Next, we need to download a binary from the [releases page](https://github.com/jdkato/vale/releases).
+Next, we need to download a binary from the [releases page](https://github.com/jdkato/vale/releases) and extract it to `/vale/bin/`. You'll probably want to add `/vale/bin/` to your `PATH` as well.
 
 (**NOTE**: There are plans to make this process even easier for v1.0.0; you can track our [progress here](https://github.com/jdkato/vale/projects/3)).
