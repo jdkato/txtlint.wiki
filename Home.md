@@ -1,14 +1,14 @@
-Welcome to the txtlint wiki! Let's get started 💥!
+Welcome to the vale wiki! Let's get started 💥!
 
 The first step is to choose an installation directory. This can be anywhere on your system, but our recommendations are:
 
-- **Windows**: `C:\txtlint`
-- **macOS** and **Linux**: `~/txtlint`
+- **Windows**: `C:\vale`
+- **macOS** and **Linux**: `~/vale`
 
 Now, you'll want to create two subdirectories: `bin` and `styles`. So, our directory structure should look like this:
 
 ```
-txtlint/
+vale/
 ├── bin/ 
 └── styles/
 ``` 
