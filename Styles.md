@@ -19,7 +19,7 @@ where *base*, *blog*, and *docs* are your styles. The [YAML](http://yaml.org/) f
 - The `type` of check you're extending;
 - a `message` to be displayed to the user;
 - the severity `level` of failing this check (suggestion, warning or error);
-- the `scope` the check operates on (see [File Formats]() to learn about scoping); and
+- the `scope` the check operates on (see [Formats](https://github.com/jdkato/vale/wiki/Formats) to learn about scoping); and
 - check-specific data (see Check Types).
 
 ## Check Types
