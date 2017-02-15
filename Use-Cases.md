@@ -21,11 +21,22 @@ And then you'd simply change your `BasedOnStyles` configuration key:
 BasedOnStyles = MainStyleGuide, client1
 ```
 
-
-
 ## Writers
 
 ## Developers
 
-## Continuous Integration
+**Continuous Integration**
+
+If you have project-specific writing guidelines (perhaps like [Homebrew](https://github.com/Homebrew/brew/blob/master/docs/Prose-Style-Guidelines.md), you'll likely want some form of CI. Vale is easy to set up on services like Travis CI and AppVeyor:
+
+```yaml
+# .travis.yml
+language: go
+install:
+  - go get https://github.com/jdkato/vale
+script:
+  - vale docs/
+```
+
+Now you can check your documentation style on every commit.
 
