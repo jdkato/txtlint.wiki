@@ -1,4 +1,4 @@
-vale looks for its configuration in a file named `.vale` or `_vale`. This file may be located in the current working directory or `$HOME`. If config files are present in both locations, the working directory's takes precedence.
+Vale looks for its configuration in a file named `.vale` or `_vale`. This file may be located in the current working directory or `$HOME`. If config files are present in both locations, the working directory's takes precedence.
 
 The basic structure of a config file is as follows:
 
