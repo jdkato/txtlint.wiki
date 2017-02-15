@@ -27,7 +27,7 @@ BasedOnStyles = MainStyleGuide, client1
 
 **Continuous Integration**
 
-If you have project-specific writing guidelines (perhaps like [Homebrew](https://github.com/Homebrew/brew/blob/master/docs/Prose-Style-Guidelines.md)), you'll likely want some form of CI. Vale is easy to set up on services like Travis CI and AppVeyor:
+If you have project-specific writing guidelines (like [Homebrew](https://github.com/Homebrew/brew/blob/master/docs/Prose-Style-Guidelines.md), perhaps), you'll likely want some form of CI. Vale is easy to set up on services like Travis CI and AppVeyor:
 
 ```yaml
 # .travis.yml
