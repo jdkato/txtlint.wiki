@@ -10,7 +10,7 @@ MinAlertLevel = warning # suggestion, warning or error
 # Global settings (applied to every syntax)
 [*]
 # List of styles to load
-BasedOnStyles = txtlint, MyCustomStyle
+BasedOnStyles = vale, MyCustomStyle
 # Style.Rule = {YES, NO} to enable or disable a specific rule
 vale.Editorializing = YES
 ...
