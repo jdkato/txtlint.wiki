@@ -37,7 +37,7 @@ If you have project-specific writing guidelines (like [Homebrew](https://github.
 # .travis.yml
 language: go
 install:
-  - go get https://github.com/jdkato/vale
+  - go get github.com/jdkato/vale
 script:
   - vale docs/
 ```
