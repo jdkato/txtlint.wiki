@@ -23,6 +23,8 @@ BasedOnStyles = MainStyleGuide, client1
 
 ## Writers
 
+Writers often have more than one style guide they need to adhere to at any given moment. Vale's notion of "styles" makes this easy to overcome: just download an existing style or create your own. Then, you can specify which style you want to work with in your config file.  
+
 ## Developers
 
 **Continuous Integration**
