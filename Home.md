@@ -9,6 +9,17 @@ You can put these anywhere you want. If you're not sure how to get started, chec
 - [Getting Started with Vale (macOS)](https://jdkato.github.io/2017/02/26/getting-started-with-vale-mac.html)
 - [Getting Started with Vale (Ubuntu)]() (Coming soon.)
 
+## Verifying Downloads
+
+Releases are signed with my [public key](https://jdkato.github.io/jdkato_gpg_key.asc). To verify a release, you can do the following:
+
+```bash
+# after downloading my public key, we need to import it
+$ gpg --import jdkato_gpg_key.asc
+# verify the signature (replace "macOS-64bit.tar.gz" with your download if necessary)
+$ gpg --verify macOS-64bit.tar.gz.asc macOS-64bit.tar.gz
+```
+
 ## Chocolatey (Windows)
 
 (Coming soon.)
