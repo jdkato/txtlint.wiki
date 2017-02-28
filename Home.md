@@ -13,10 +13,6 @@ You can put these anywhere you want. If you're not sure how to get started, chec
 
 (Coming soon.)
 
-## Homebrew (macOS)
-
-(Coming soon.)
-
 ## Go
 
 If you have Go installed, you can simply use:
