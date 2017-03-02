@@ -72,7 +72,7 @@ type: substitution
 message: Consider using '%s' instead of '%s'
 ignorecase: true
 level: warning
-map:
+swap:
   abundance: plenty
   accelerate: speed up
 ```
@@ -80,14 +80,14 @@ map:
 A `substitution` check associates a string with a preferred form. If we want to suggest the use of "plenty" instead of "abundance," for example, we'd write:
 
 ```yaml
-map:
+swap:
   abundance: plenty
 ```
 
 The keys  may be regular expressions, but they cannot include nested capture groups:
 
 ```yaml
-map:
+swap:
   '(?:give|gave) rise to': lead to # this is okay
   '(give|gave) rise to': lead to # this is bad!
 ```
@@ -110,8 +110,7 @@ type: occurrence
 scope: sentence
 level: suggestion
 max: 25
-tokens:
-  - '\b(\w+)\b'
+token: '\b(\w+)\b'
 ``` 
 
 An `occurrence` check limits the number of times a particular token can appear in a given scope. In the example above, we're limiting the number of words per sentence.
@@ -140,7 +139,7 @@ message: "Inconsistent spelling of '%s'"
 level: warning
 scope: text
 ignorecase: true
-map:
+either:
   advisor: adviser
   centre: center
 ```
@@ -154,13 +153,13 @@ type: conditional
 message: "'%s' has no definition"
 level: warning
 scope: text
-if: \b([A-Z]{3,5})\b
-then: (?:\b[A-Z][a-z]+ )+\(([A-Z]{3,5})\)
+first: \b([A-Z]{3,5})\b
+second: (?:\b[A-Z][a-z]+ )+\(([A-Z]{3,5})\)
 exceptions:
   - ABC
 ```
 
-A `conditional` check ensures that the existence of `if` implies the existence of `then`. For example, consider the following text:
+A `conditional` check ensures that the existence of `first` implies the existence of `second`. For example, consider the following text:
 
 > According to Wikipedia, the World Health Organization (WHO) is a specialized agency of the United Nations that is concerned with international public health. We can now use WHO because it has been defined, but we can't use DAFB because people may not know what it represents. We can use `DAFB` when it's presented as code, though.
 
