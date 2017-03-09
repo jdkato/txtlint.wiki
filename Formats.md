@@ -6,8 +6,6 @@ The current approach to supporting these formats is simple:
 2. as we're reading, we look for certain sections (headings, codeblocks, etc.) and apply scopes to them; and
 3. depending on the scope, we either ignore it or lint it.
 
-You can run `vale --debug file` to have `file` annotated line-by-line according to how it was linted. For example, here's an annotated version of Markdown Here's Cheatsheet: [Markdown-Here-Annotated.txt](https://gist.github.com/jdkato/ce10dcb18e0cf6f65d11cfddc26f010e). If you come across a bug, feel free to create [an Issue](https://github.com/jdkato/txtlint/issues/new).
-
 ## Scoping
 
 Vale uses a scoping system to provide greater control over where rules apply. A scope is specified through a *selector* such as `paragraph.rst`, which indicates that the rule applies to all paragraphs in reStrucutredText files.
@@ -25,52 +23,23 @@ See the sections below to learn more about each format's possible scopes.
 
 Vale applies four scopes to Markdown: `text.md`, `paragraph.md`, `sentence.md`, and `heading.md`.
 
-Indented and raw HTML blocks are ignored. Fenced code blocks are ignored if no info string is provided. If an info string is provided, we try to lint it according to its syntax (see Source Code). For example,
-
-
-    ```js
-    console.log("hi") // This is a comment
-    ```
-
-would be linted as JavaScript. Inline code such as `` `foo` `` is also ignored.
+Indented, raw HTML and fenced blocks are ignored.
 
 ## HTML
 
 HTML gets four scopes: `text.html`, `paragraph.html`, `sentence.html`, and `heading.html`.
 
-`script` and `style` tags are ignored.
+`script`, `style`, `code` and `pre` tags are ignored.
 
 ## reStructuredText
 
 Vale applies four scopes to reStructuredText: `text.rst`, `paragraph.rst`, `sentence.rst`, and `heading.rst`.
-
-Code blocks are linted according to their syntax. For example, 
-
-```rst
-.. code:: python
-
-  def my_function():
-      """just a test"""
-      print("bye")
-```
-would be linted as Python source code. If a syntax isn't recognized or isn't provided, the block is ignored. Inline literals such as ```` ``foo`` ```` are also ignored.
+ 
+Literal and code blocks are ignored. Inline literals such as ```` ``foo`` ```` are also ignored.
 
 ## AsciiDoc
 
 Vale applies four scopes to Asciidoc: `text.adoc`, `paragraph.adoc`, `sentence.adoc`, and `heading.adoc`.
-
-Like Markdown and reStructuredText, Asciidoc code blocks will be linted if a syntax is provided:
-
-```adoc
-[source, python]
-----
-def foo():
-    """
-    This will be linted as Python.
-    """
-    obviously = False
-----
-```
 
 ## LaTeX
 
