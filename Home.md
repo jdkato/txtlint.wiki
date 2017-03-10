@@ -25,5 +25,5 @@ $ gpg --verify macOS-64bit.tar.gz.asc macOS-64bit.tar.gz
 If you have Go installed, you can simply use:
 
 ```bash
-$ go get github.com/jdkato/vale
+$ go get github.com/ValeLint/vale
 ```
