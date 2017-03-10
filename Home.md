@@ -20,10 +20,6 @@ $ gpg --import jdkato_gpg_key.asc
 $ gpg --verify macOS-64bit.tar.gz.asc macOS-64bit.tar.gz
 ```
 
-## Chocolatey (Windows)
-
-(Coming soon.)
-
 ## Go
 
 If you have Go installed, you can simply use:
